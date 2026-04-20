@@ -1,0 +1,6 @@
+selenium
+pandas
+sqlalchemy
+pyodbc
+tdqm
+python-dotenv
